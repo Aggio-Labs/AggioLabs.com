@@ -1,0 +1,5 @@
+# Every page of aggiolabs.com can be read by the search engines.
+User-agent: *
+Allow: /
+
+Sitemap: https://aggiolabs.com/sitemap.xml
