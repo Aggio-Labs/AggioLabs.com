@@ -1,4 +1,4 @@
-<!-- aggiobubbles.svg: a bubble diagram, each room a bubble, each line the link of two rooms. -->
+<!-- bandolo.svg: a bubble diagram, each room a bubble, each line the link of two rooms. -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360">
   <g fill="none" stroke="#0b3fa8" stroke-width="5">
     <path d="M252 190 418 112M248 200 432 262"/>
