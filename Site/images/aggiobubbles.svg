@@ -1,0 +1,15 @@
+<!-- aggiobubbles.svg: a bubble diagram, each room a bubble, each line the link of two rooms. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360">
+  <g fill="none" stroke="#0b3fa8" stroke-width="5">
+    <path d="M252 190 418 112M248 200 432 262"/>
+    <path d="M258 178 412 98" />
+    <path d="M150 90 230 170M440 120 520 200" stroke-dasharray="4 14" stroke-linecap="round"/>
+  </g>
+  <circle cx="235" cy="190" r="92" fill="#0b3fa8"/>
+  <circle cx="425" cy="105" r="62" fill="#3f6fd6"/>
+  <circle cx="440" cy="265" r="54" fill="#fff"/>
+  <circle cx="118" cy="72" r="42" fill="#fff"/>
+  <circle cx="535" cy="190" r="34" fill="#0a1f4f"/>
+  <circle cx="95" cy="290" r="30" fill="#3f6fd6"/>
+  <path d="M121 275 158 246" stroke="#0b3fa8" stroke-width="5"/>
+</svg>

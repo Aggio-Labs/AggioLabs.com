@@ -1,0 +1,19 @@
+<!-- trama.svg: the mark of Trama over a graph of commits, its branches in the colours of its lanes. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360">
+  <g fill="none" stroke-width="7" stroke-linecap="round">
+    <path d="M330-10V370" stroke="#6f9bff"/>
+    <path d="M330 40C330 80 400 70 400 110V230C400 270 330 260 330 300" stroke="#ff9a5c"/>
+    <path d="M400 130C400 170 470 160 470 200V370" stroke="#5fd08a"/>
+    <path d="M330 90C330 130 540 90 540 150V370" stroke="#d58cf0"/>
+  </g>
+  <g stroke="#0a1f4f" stroke-width="6">
+    <g fill="#6f9bff"><circle cx="330" cy="40" r="15"/><circle cx="330" cy="90" r="15"/><circle cx="330" cy="200" r="15"/><circle cx="330" cy="300" r="15"/></g>
+    <g fill="#ff9a5c"><circle cx="400" cy="130" r="15"/><circle cx="400" cy="215" r="15"/></g>
+    <g fill="#5fd08a"><circle cx="470" cy="215" r="15"/><circle cx="470" cy="300" r="15"/></g>
+    <g fill="#d58cf0"><circle cx="540" cy="170" r="15"/><circle cx="540" cy="270" r="15"/></g>
+  </g>
+  <g transform="translate(40 76) scale(6.5)" fill="none" stroke="#fff" stroke-linecap="round" stroke-width="2.6">
+    <path d="M3.5 14h9M8 14v12" opacity=".7"/>
+    <path d="M14.5 6h14M21.5 6v20"/>
+  </g>
+</svg>

@@ -1,0 +1,16 @@
+<!-- aggioassistant.svg: a plan being drawn, one wall highlighted, and the card that approves its change. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360">
+  <g fill="none" stroke="#7d8798" stroke-width="5" stroke-linejoin="round">
+    <path d="M60 60H330V300H60ZM60 180H190M190 60V130M190 180V300"/>
+    <path d="M190 130A50 50 0 0 1 240 180" stroke-width="3"/>
+  </g>
+  <path d="M60 180H190" stroke="#f08927" stroke-width="12"/>
+  <path d="M190 180 300 160" stroke="#f08927" stroke-width="3" stroke-dasharray="3 9" stroke-linecap="round"/>
+  <rect x="306" y="96" width="250" height="176" rx="16" fill="#0d1016"/>
+  <rect x="300" y="88" width="250" height="176" rx="16" fill="#fff"/>
+  <g stroke="#c3cad6" stroke-width="10" stroke-linecap="round"><path d="M328 122H470M328 150H520M328 178H430"/></g>
+  <rect x="324" y="206" width="96" height="38" rx="9" fill="#f08927"/>
+  <path d="m360 225 9 9 17-18" fill="none" stroke="#22262e" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="432" y="206" width="96" height="38" rx="9" fill="#e6eaf1"/>
+  <path d="m472 217 16 16m0-16-16 16" stroke="#5f6b80" stroke-width="5" stroke-linecap="round"/>
+</svg>

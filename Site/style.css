@@ -1,0 +1,380 @@
+/*
+ * style.css: the look of the website of Aggio Labs, for its pages in every language.
+ *
+ * Copyright (C) 2026  Samuel Martineau, GNU General Public License v3
+ */
+
+/* The font of Aggio Labs, Space Grotesk (SIL Open Font License, fonts/OFL.txt) */
+@font-face {
+    font-family: "Space Grotesk";
+    font-weight: 400;
+    src: url("fonts/SpaceGrotesk-Regular.ttf") format("truetype");
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Space Grotesk";
+    font-weight: 600;
+    src: url("fonts/SpaceGrotesk-SemiBold.ttf") format("truetype");
+    font-display: swap;
+}
+
+/* The colours and the sizes, light by default */
+:root {
+    --brand: #0b3fa8;
+    --brand-pale: #c9d4ee;
+    --night: #0a1f4f;
+    --background: #fff;
+    --text: #141b2b;
+    --text-muted: #525d72;
+    --link: #0b3fa8;
+    --line: #d5dbe8;
+    --gutter: max(5vw, 20px);
+    --gap: clamp(28px, 4vw, 56px);
+    --radius: 14px;
+
+    color-scheme: light dark;
+    font-family: "Space Grotesk", system-ui, sans-serif;
+    font-size: 17px;
+    line-height: 1.55;
+    color: var(--text);
+    background: var(--background);
+    scroll-behavior: smooth;
+}
+
+/* The elements */
+* {
+    box-sizing: border-box;
+    min-width: 0;
+}
+
+body {
+    margin: 0;
+}
+
+h1,
+h2,
+h3,
+p,
+ul {
+    margin: 0;
+}
+
+h1,
+h2,
+h3 {
+    font-weight: 600;
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+    text-wrap: balance;
+}
+
+h2 {
+    font-size: clamp(1.8rem, 3.4vw, 2.6rem);
+}
+
+h3 {
+    font-size: 1.6rem;
+}
+
+a {
+    color: var(--link);
+    text-underline-offset: 3px;
+}
+
+a:focus-visible {
+    outline: 3px solid currentcolor;
+    outline-offset: 3px;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+/* The top of the page, on the blue of Aggio Labs */
+.top {
+    position: relative;
+    overflow: hidden;
+    color: #fff;
+    background: var(--brand);
+}
+
+.top a {
+    color: #fff;
+}
+
+.bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 28px;
+    align-items: center;
+    padding: 22px var(--gutter);
+}
+
+.bar .home {
+    margin-right: auto;
+}
+
+.bar .home img {
+    width: 132px;
+    height: auto;
+}
+
+.bar nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 24px;
+}
+
+.bar nav a {
+    padding: 10px 0;
+    text-decoration: none;
+}
+
+.bar nav a:hover {
+    text-decoration: underline;
+}
+
+.hero {
+    display: grid;
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+    gap: var(--gap);
+    align-items: center;
+    min-height: min(600px, 74vh);
+    padding: 24px var(--gutter) 72px;
+}
+
+.hero h1 {
+    font-size: clamp(2.4rem, 6vw, 4.6rem);
+    line-height: 1.02;
+}
+
+.hero p {
+    max-width: 34em;
+    margin-top: 24px;
+    font-size: 1.15rem;
+}
+
+.hero .mark {
+    justify-self: end;
+    width: min(100%, 500px);
+    height: auto;
+    margin-bottom: -150px;
+}
+
+.button {
+    display: inline-block;
+    margin-top: 32px;
+    padding: 13px 24px;
+    font-weight: 600;
+    text-decoration: none;
+    background: #fff;
+    border-radius: var(--radius);
+}
+
+.top .button {
+    color: var(--brand);
+}
+
+.button:hover {
+    background: var(--brand-pale);
+}
+
+/* The applications: a picture on the colour of each, then what it is and where to go */
+.apps {
+    padding: clamp(48px, 7vw, 96px) var(--gutter) 0;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 56px var(--gap);
+    padding: 0;
+    margin-top: 36px;
+    list-style: none;
+}
+
+.app {
+    grid-column: span 3;
+}
+
+.app.wide {
+    display: grid;
+    grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+    grid-column: 1 / -1;
+    gap: var(--gap);
+    align-items: center;
+}
+
+.picture {
+    display: grid;
+    grid-template-rows: 100%;
+    place-items: center;
+    height: 300px;
+    overflow: hidden;
+    border-radius: var(--radius);
+}
+
+.picture img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.wide .picture {
+    height: 380px;
+}
+
+.picture .logo {
+    width: 58%;
+    height: 62%;
+}
+
+.ordito .picture {
+    background: #d9622b;
+}
+
+.trama .picture {
+    background: var(--night);
+}
+
+.aggiobubbles .picture {
+    background: var(--brand-pale);
+}
+
+.aggiocad .picture {
+    background: #3a070a;
+}
+
+.aggioassistant .picture {
+    background: #22262e;
+}
+
+.app h3 {
+    margin-top: 22px;
+}
+
+.app .state {
+    margin-top: 6px;
+    font-size: 0.95rem;
+    color: var(--text-muted);
+}
+
+.app .what {
+    max-width: 36em;
+    margin-top: 12px;
+}
+
+.links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 24px;
+    padding: 0;
+    margin-top: 10px;
+    list-style: none;
+}
+
+.links a {
+    display: inline-block;
+    padding: 9px 0;
+}
+
+.links .main {
+    font-weight: 600;
+}
+
+.next {
+    padding-top: 28px;
+    margin-top: 56px;
+    border-top: 1px solid var(--line);
+}
+
+/* About Aggio Labs, on the dark blue */
+.about {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr);
+    gap: var(--gap);
+    padding: clamp(48px, 7vw, 88px) var(--gutter);
+    margin-top: clamp(56px, 8vw, 104px);
+    color: #fff;
+    background: var(--night);
+}
+
+.about a {
+    color: #fff;
+}
+
+.about p {
+    max-width: 38em;
+    font-size: 1.1rem;
+}
+
+.about p + p {
+    margin-top: 18px;
+}
+
+/* The credits and the end of the page */
+.end {
+    padding: 48px var(--gutter);
+    font-size: 0.95rem;
+    color: var(--text-muted);
+}
+
+.end h2 {
+    font-size: 1.15rem;
+    color: var(--text);
+}
+
+.end p {
+    max-width: 62em;
+    margin-top: 12px;
+}
+
+/* The dark mode of the computer */
+@media (prefers-color-scheme: dark) {
+    :root {
+        --background: #0c1120;
+        --text: #eef1f8;
+        --text-muted: #a5afc4;
+        --link: #9dbaff;
+        --line: #2a334a;
+    }
+}
+
+/* The tablets and the phones */
+@media (width <= 820px) {
+    .app,
+    .app.wide {
+        display: block;
+        grid-column: 1 / -1;
+    }
+
+    .picture,
+    .wide .picture {
+        height: 260px;
+    }
+
+    .about {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
+
+@media (width <= 620px) {
+    .hero {
+        grid-template-columns: minmax(0, 1fr);
+        padding-bottom: 0;
+    }
+
+    .hero .mark {
+        width: 62%;
+        margin-bottom: -56px;
+    }
+}
+
+/* No movement for who asks for none */
+@media (prefers-reduced-motion: reduce) {
+    :root {
+        scroll-behavior: auto;
+    }
+}
