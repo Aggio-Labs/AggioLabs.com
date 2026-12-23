@@ -2,7 +2,7 @@
 
 The main website of [Aggio Labs](https://github.com/Aggio-Labs), at
 <https://aggiolabs.com>: what Aggio Labs is, and the links to its applications
-(Ordito, Trama, AggioBubbles, AggioCad, AggioAssistant), in French and in
+(Ordito, Trama, Bandolo, AggioCad, AggioAssistant), in French and in
 English.
 
 ## Try It

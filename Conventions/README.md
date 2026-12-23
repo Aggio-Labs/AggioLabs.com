@@ -38,7 +38,7 @@ here and not kept there misleads the visitor.*
 - The logos are copies of the brand kit (`assets/brand` of
   `Aggio-Labs/.github`), never redrawn here: `ordito.svg` is its logo in white,
   since it stands on the orange of Ordito. `favicon.svg`, `trama.svg`,
-  `aggiobubbles.svg` and `aggioassistant.svg` are drawn by hand here.
+  `bandolo.svg` and `aggioassistant.svg` are drawn by hand here.
 
 *Why: a logo changed in the brand kit is copied again, and stays the same
 everywhere.*
